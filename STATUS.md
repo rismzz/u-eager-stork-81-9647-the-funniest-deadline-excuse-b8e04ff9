@@ -22,7 +22,8 @@ Ide: anjing tidak memakan PR — ia duduk di laptop dan mengirim email kosong ke
 
 - Repo: https://github.com/rismzz/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 (publik)
 - Commit kode: 53faeab66ef795819d9fb32e17ca636006036a27
-- Commit final (HEAD, termasuk STATUS.md ini): diisi setelah push — lihat laporan builder.
+- Commit STATUS.md: 923a9ebfd0fed0c632199c603a7a82cf43956aac
+- Commit final (HEAD, termasuk STATUS.md ini): lihat laporan builder (commit yang menambahkan baris ini).
 - `.makefun/owner.json` ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo: homepage https://make.fun/bounty/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 + topic makefun (diverifikasi setelah push).
